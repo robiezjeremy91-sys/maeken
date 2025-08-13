@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maeken — 外装リフォーム & 左官工事</title>
+  <meta name="description" content="Maeken：外装リフォームの専門家 — 左官工事、コンクリートブロック、コンクリートスラブ施工。無料見積もりと丁寧な施工。" />
+  <style>
+    body {font-family: 'Segoe UI', sans-serif; margin:0; background:#f6f6f6; color:#222; line-height:1.6;}
+    header {background:#1f2937; color:#fff; padding:1rem 0; box-shadow:0 2px 6px rgba(0,0,0,0.2);}
+    .container {width:90%; max-width:1200px; margin:0 auto;}
+    nav {display:flex; justify-content:space-between; align-items:center;}
+    nav a {color:#fff; text-decoration:none; margin-left:1.2rem; font-weight:bold;}
+    nav a:hover {text-decoration:underline;}
+    h1,h2,h3 {margin-top:0; font-weight:600;}
+    section {padding:3rem 0;}
+    .hero {background:url('https://images.unsplash.com/photo-1581092336315-7080b7e39418?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat; color:#fff; text-align:center; padding:6rem 1rem;}
+    .hero h1 {font-size:2.5rem; background:rgba(0,0,0,0.6); display:inline-block; padding:0.5rem 1rem; border-radius:6px;}
+    .grid {display:grid; gap:2rem;}
+    .grid-3 {grid-template-columns:repeat(auto-fit, minmax(250px,1fr));}
+    .card {background:#fff; padding:1.5rem; border-radius:6px; box-shadow:0 2px 8px rgba(0,0,0,0.1);}
+    .card h3 {color:#1f2937;}
+    .contact {display:grid; gap:2rem; grid-template-columns:1fr 1fr;}
+    form input, form textarea {width:100%; padding:0.8rem; border:1px solid #ccc; border-radius:4px;}
+    form button {background:#2563eb; color:#fff; padding:0.8rem 1.2rem; border:none; border-radius:4px; cursor:pointer;}
+    form button:hover {background:#1e4db7;}
+    footer {background:#1f2937; color:#fff; text-align:center; padding:1.5rem 0; margin-top:2rem;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div><strong>Maeken</strong></div>
+        <div>
+          <a href="#services">サービス</a>
+          <a href="#realisations">施工事例</a>
+          <a href="#apropos">会社概要</a>
+          <a href="#contact">お問い合わせ</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>耐久性と美しさを兼ね備えた外装リフォーム</h1>
+    <p>左官工事、ブロック塀、コンクリートスラブ施工はお任せください</p>
+  </section>
+
+  <main class="container">
+    <section id="services">
+      <h2>サービス内容</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3>外構左官工事</h3>
+          <p>基礎、花壇、階段、スラブなど、熟練の技術で施工します。</p>
+        </div>
+        <div class="card">
+          <h3>ブロック塀・間仕切り</h3>
+          <p>正確な水平・垂直で耐久性のある塀や間仕切りを施工します。</p>
+        </div>
+        <div class="card">
+          <h3>コンクリートスラブ施工</h3>
+          <p>テラス、アプローチ、作業場など用途に合わせた施工を行います。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="realisations">
+      <h2>施工事例</h2>
+      <p>過去のプロジェクト写真をここに掲載可能です。</p>
+    </section>
+
+    <section id="apropos">
+      <h2>会社概要</h2>
+      <p>Maekenは地域密着型の外装リフォーム企業です。品質、納期、誠実な対応をお約束します。</p>
+    </section>
+
+    <section id="contact" class="contact">
+      <div>
+        <h2>お問い合わせ</h2>
+        <form>
+          <label>お名前*<br><input type="text" required></label><br>
+          <label>メールアドレス*<br><input type="email" required></label><br>
+          <label>電話番号<br><input type="tel"></label><br>
+          <label>メッセージ*<br><textarea required></textarea></label><br>
+          <button type="submit">送信</button>
+        </form>
+      </div>
+      <div class="card">
+        <h3>会社情報</h3>
+        <p><strong>対応エリア:</strong> 拠点から40km圏内</p>
+        <p><strong>営業時間:</strong> 平日 8:00〜18:00</p>
+        <p><strong>メール:</strong> contact@maeken.jp</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="y"></span> Maeken — 全著作権所有</p>
+    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  </footer>
+</body>
+</html>
